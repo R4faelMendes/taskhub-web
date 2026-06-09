@@ -33,6 +33,7 @@ const sheets = {
     postLogin: (user) => api.post("/login", user),
     postUser: (user) => api.post("/user", user),
     getUser: () => api.get("/user"),
+    
 };
 
 export default sheets;
